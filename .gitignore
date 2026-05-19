@@ -21,7 +21,7 @@ output/
 logs/
 
 # IDE
-.vscode/
+# .vscode/
 .idea/
 
 # OS

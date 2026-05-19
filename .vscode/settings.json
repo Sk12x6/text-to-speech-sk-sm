@@ -1,0 +1,14 @@
+{
+    // Use the project's virtual environment interpreter
+    "python.pythonPath": "${workspaceFolder}/venv/Scripts/python.exe",
+    // Ensure VS Code knows where Applio's modules live
+    "python.analysis.extraPaths": [
+        "C:/Applio-main"
+    ],
+    // Enable auto‑search of packages inside the venv
+    "python.analysis.autoSearchPaths": true,
+    // Basic type checking (no strict errors)
+    "python.analysis.typeCheckingMode": "basic",
+    // Show import suggestions even if they are outside the workspace
+    "python.analysis.extraSearchPaths": []
+}
